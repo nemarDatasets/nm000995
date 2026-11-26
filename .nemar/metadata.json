@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "EBRU ERGUN": {
+      "orcid": "0000-0002-5371-7238"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/npc3gjmd44",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0334784",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000995",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000995",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG+NIRS data set: FNIRS BIDS Dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "72.03 MB (721 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-NIRS conversion of a public fNIRS release (Mendeley Data) from a scrolling text reading brain-computer interface study. It contains epoched hemoglobin concentration trial segments (120 trials x 250 samples x 18 channels per subject at 10.17 Hz) for six subjects, each with a single chromophore (HbO, HbR or HbT). Continuous recordings, trial labels and optode positions are not part of the release.",
+  "methods_description": "Healthy volunteers performed a scrolling text reading paradigm with four scroll-direction classes, in six sessions of 20 trials per participant. fNIRS was recorded with 18 channels at 10.17 Hz with 24 s trials. The released depositor-processed trial arrays were converted to SNIRF 1.1 with each epoch written as its own run.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "scrolling text reading"
+    },
+    {
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "epoched data"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
+  "source_hash": "e4729884d8525250659c0f11cb8e16486c113976183206baf65e3e6aac6a9f57"
+}
