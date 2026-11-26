@@ -1,0 +1,37 @@
+{
+  "Name": "EEG+NIRS data set: FNIRS BIDS Dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "EBRU ERGUN"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/npc3gjmd44",
+    "https://data.mendeley.com/datasets/npc3gjmd44",
+    "https://doi.org/10.1371/journal.pone.0334784"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. The release holds only trial segments: one array of 120 trials x 250 samples x 18 channels per subject (Subject<k>_<oxy|deoxy|total>.mat, one chromophore per subject). The continuous recordings and the trial labels are not in the release. The paper describes a 2nd-order band-stop filter for EEG and NIRS; whether it was applied to the released arrays is not stated."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "8c75b92dc1",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS release"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17632/npc3gjmd44",
+      "URL": "https://data.mendeley.com/datasets/npc3gjmd44"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0334784).",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The study protocol was reviewed and approved by the Karadeniz Technical University Ethics Committee, guaranteeing adherence to ethical guidelines and protection of participants’ rights throughout the research process. The study was conducted according to the tenets of the Declaration of Helsinki [ 20 ] and was approved by the Ethics Committee of Karadeniz Technical University. (europepmc:PMC12614623 (doi:10.1371/journal.pone.0334784))"
+  ]
+}

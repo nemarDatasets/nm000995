@@ -1,0 +1,11 @@
+{
+  "TaskName": "scrollingtext",
+  "SamplingFrequency": 10.17,
+  "NIRSChannelCount": 0,
+  "NIRSSourceOptodeCount": 18,
+  "NIRSDetectorOptodeCount": 18,
+  "RecordingDuration": 24.5821,
+  "RecordingType": "epoched",
+  "MiscChannelCount": 18,
+  "EpochLength": 24.5821
+}
