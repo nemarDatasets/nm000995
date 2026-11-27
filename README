@@ -1,6 +1,6 @@
 # EEG+NIRS data set
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Dataset type: derivative
 
@@ -66,5 +66,5 @@ The EEG+NIRS dataset was collected at Atatürk University, Faculty of Sports Sci
 
 ## Known gaps
 
-- Epoch-only release: no continuous recording; each run is one released trial (run number = trial index in the array, 1..120); the order of trials across the paper's six sessions is not stated.
+- Epoch-only release: no continuous recording; each run is one released trial (run number = trial index in the array, 1.120); the order of trials across the paper's six sessions is not stated.
 
