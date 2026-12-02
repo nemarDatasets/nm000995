@@ -12,6 +12,11 @@ NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 The EEG+NIRS dataset was collected at Atatürk University, Faculty of Sports Science. Eight healthy volunteers (five males and three females), aged between 19 and 38 years, participated in the experiments, conducted in 2022 (repository description; exact recording dates left out).
 
+
+## Citation and contact
+
+EBRU ERGUN. "EEG+NIRS data set". https://data.mendeley.com/datasets/npc3gjmd44. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:npc3gjmd44)
@@ -21,6 +26,17 @@ The EEG+NIRS dataset was collected at Atatürk University, Faculty of Sports Sci
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1371/journal.pone.0334784 (A novel scrolling text reading paradigm for improving the performance of multiclass and hybrid brain computer interface systems) [paper link (confirmed, reverse)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study protocol was reviewed and approved by the Karadeniz Technical University Ethics Committee, guaranteeing adherence to ethical guidelines and protection of participants’ rights throughout the research process. The study was conducted according to the tenets of the Declaration of Helsinki [ 20 ] and was approved by the Ethics Committee of Karadeniz Technical University. (europepmc:PMC12614623 (doi:10.1371/journal.pone.0334784)).
+
+
+## At a glance
+
+- 6 participant(s); 720 SNIRF recording(s); task(s): scrollingtext; sampling 10.17 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
