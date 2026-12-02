@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG+NIRS data set: FNIRS BIDS Dataset",
-  "description": "A BIDS-NIRS (SNIRF) conversion of the public EEG+NIRS dataset collected at Atatürk University, Faculty of Sports Science, in 2022. It contains epoched hemoglobin trial segments (120 trials x 250 samples x 18 channels per subject, one chromophore each) from six subjects performing a scrolling text reading paradigm for hybrid brain-computer interfaces. Continuous recordings and trial labels are not part of the release.",
-  "methods_description": "Eight healthy volunteers took part in a scrolling text reading paradigm with four scroll-direction classes (right, left, up, down) in randomized order, across six sessions of 20 trials each. NIRS was recorded with 18 channels at 10.17 Hz, with trials of about 24 s. The released epoched hemoglobin arrays (HbO, HbR or HbT) were converted to SNIRF 1.1 without filtering or resampling.",
+  "title": "EEG+NIRS data set (scrolling text reading paradigm, fNIRS subset)",
+  "description": "A BIDS-NIRS (SNIRF) conversion of the public EEG+NIRS dataset acquired with a novel scrolling text reading paradigm for brain-computer interface research. It contains epoched hemoglobin concentration data (HbO, HbR, HbT) from six subjects: 120 trials of 250 samples across 18 channels each, sampled at 10.17 Hz. Continuous recordings, trial labels and optode positions are not part of the release.",
+  "methods_description": "Data were collected at Atatürk University, Faculty of Sports Science, in 2022 from healthy volunteers performing a scrolling text reading task with four scroll-direction classes (right, left, up, down) in randomized order. Each participant completed six sessions of 20 trials. NIRS was recorded with 18 channels from 8 emitters and 8 detectors, at 10.17 Hz with roughly 24 s trials. The depositor's released epoch arrays were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,7 +16,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "brain-computer interface"
@@ -28,7 +28,7 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "hybrid BCI"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -59,7 +59,7 @@
     "nirs"
   ],
   "sizes": [
-    "72.03 MB (721 files)"
+    "145 MB (1441 files)"
   ],
   "formats": [
     ".json",
@@ -67,5 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "83548ba8463aba011bafd30ccfc534c4ebe3719fe0068ac9e69e7cddb8420c57"
+  "source_hash": "c32b8830a9cc6cba2b273fa8853bdc3eb51fbc0755e28aa02e0188c472412cc4"
 }
