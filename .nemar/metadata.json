@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG+NIRS data set (scrolling text reading paradigm, fNIRS subset)",
-  "description": "A BIDS-NIRS (SNIRF) conversion of the public EEG+NIRS dataset acquired with a novel scrolling text reading paradigm for brain-computer interface research. It contains epoched hemoglobin concentration data (HbO, HbR, HbT) from six subjects: 120 trials of 250 samples across 18 channels each, sampled at 10.17 Hz. Continuous recordings, trial labels and optode positions are not part of the release.",
-  "methods_description": "Data were collected at Atatürk University, Faculty of Sports Science, in 2022 from healthy volunteers performing a scrolling text reading task with four scroll-direction classes (right, left, up, down) in randomized order. Each participant completed six sessions of 20 trials. NIRS was recorded with 18 channels from 8 emitters and 8 detectors, at 10.17 Hz with roughly 24 s trials. The depositor's released epoch arrays were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of the fNIRS subset of a public EEG+NIRS release collected with a scrolling text reading paradigm for brain-computer interfaces. It contains epoched hemoglobin concentration trial segments (120 trials x 250 samples x 18 channels per subject, one chromophore per subject) from six participants. The release has no continuous recordings, trial labels, or optode positions.",
+  "methods_description": "Data were collected at Atatürk University, Faculty of Sports Science, in 2022 from healthy volunteers performing a scrolling text reading task with four scroll-direction classes. NIRS was recorded with a NIRx device (18 channels from 8 emitters and 8 detectors) at 10.17 Hz. Each released 250-sample trial segment is stored as its own run in SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,7 +16,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "EEG"
     },
     {
       "term": "brain-computer interface"
@@ -28,7 +28,7 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -67,5 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c32b8830a9cc6cba2b273fa8853bdc3eb51fbc0755e28aa02e0188c472412cc4"
+  "source_hash": "23646da4938b13e90cba7a7a8e3db800b26c47467bab97eb4b9efba918af71de"
 }
