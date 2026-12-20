@@ -26,7 +26,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/npc3gjmd44",
-      "URL": "https://data.mendeley.com/datasets/npc3gjmd44"
+      "URL": "https://data.mendeley.com/datasets/npc3gjmd44",
+      "Version": "1.0"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0334784).",
