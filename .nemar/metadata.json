@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG+NIRS data set (scrolling text reading paradigm, fNIRS subset)",
-  "description": "A BIDS-NIRS (SNIRF) conversion of the fNIRS subset of a public EEG+NIRS release collected with a scrolling text reading paradigm for brain-computer interfaces. It contains epoched hemoglobin concentration trial segments (120 trials x 250 samples x 18 channels per subject, one chromophore per subject) from six participants. The release has no continuous recordings, trial labels, or optode positions.",
-  "methods_description": "Data were collected at Atatürk University, Faculty of Sports Science, in 2022 from healthy volunteers performing a scrolling text reading task with four scroll-direction classes. NIRS was recorded with a NIRx device (18 channels from 8 emitters and 8 detectors) at 10.17 Hz. Each released 250-sample trial segment is stored as its own run in SNIRF 1.1.",
+  "description": "A BIDS-NIRS conversion of a public fNIRS release from a scrolling text reading paradigm designed for multiclass and hybrid brain-computer interface systems. It contains epoched hemoglobin concentration trial segments (120 trials x 250 samples x 18 channels per subject) for six subjects, each with one chromophore (HbO, HbR or HbT). Participants were healthy volunteers recorded at Atatürk University. The data are depositor-processed derivatives, and trial labels and continuous recordings are not included.",
+  "methods_description": "Eight healthy volunteers took part in experiments conducted in 2022. NIRS data were recorded with 18 channels at 10.17 Hz, with trials of about 24 s. The paradigm used four scroll directions (right, left, up, down) in randomized order, with six sessions of 20 trials per participant. The released trial arrays were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "SNIRF"
+      "term": "hybrid BCI"
     }
   ],
   "related_identifiers": [
@@ -67,5 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "23646da4938b13e90cba7a7a8e3db800b26c47467bab97eb4b9efba918af71de"
+  "source_hash": "6efe7fdc764edc4d61bd1c6e21a8554c28f9166e1e7c0ab4a79763434324e11e"
 }
