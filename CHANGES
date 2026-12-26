@@ -1,3 +1,6 @@
+1.0.5 2026-12-26
+	- Replaced internal tooling tokens in README/CHANGES/dataset_description.json and converted flattened mode-100644 annex pointers to hashdirmixed mode-120000 git-annex symlinks.
+
 1.0.4 2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 
@@ -19,4 +22,4 @@
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.0 2026-11-26
-  - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - Prepared clean BIDS release via NEMAR conversion pipeline (CC-BY-4.0, verified ethics, privacy-sanitized).
