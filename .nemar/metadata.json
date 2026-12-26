@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG+NIRS data set (scrolling text reading paradigm, fNIRS subset)",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public fNIRS release from an EEG+NIRS study using a scrolling text reading paradigm for brain-computer interface research. The release contains epoched hemoglobin concentration trial segments (120 trials x 250 samples x 18 channels per subject) for six subjects, sampled at 10.17 Hz. Continuous recordings and trial labels are not included in the depositor's release.",
-  "methods_description": "Data were collected at Atatürk University, Faculty of Sports Science, from healthy volunteers during a scrolling text reading task with four scroll-direction classes (right, left, up, down) in randomized order, six sessions of 20 trials per participant. NIRS was recorded with 18 channels from 8 emitters and 8 detectors at 10.17 Hz. The released trial arrays were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public fNIRS release from an EEG+NIRS study using a scrolling text reading paradigm for multiclass and hybrid brain-computer interfaces. The release contains epoched hemoglobin concentration trial segments (120 trials x 250 samples x 18 channels per subject, one chromophore per subject) for six participants, recorded at Atatürk University. Continuous recordings, trial labels and optode positions are not included in the release.",
+  "methods_description": "Healthy volunteers performed a scrolling text reading task with four scroll-direction classes (right, left, up, down) presented in randomized order, in six sessions of 20 trials per participant. fNIRS was recorded with a NIRx device (18 channels, 8 emitters and 8 detectors) at 10.17 Hz, with trials of about 24 s. The released epoch arrays were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "EEG-NIRS hybrid"
     }
   ],
   "related_identifiers": [
@@ -59,13 +59,14 @@
     "nirs"
   ],
   "sizes": [
-    "145 MB (1441 files)"
+    "72.98 MB (721 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "db2f15bc0201813bcc56eb882dbc511da764bce4282652d6dc9d2c5a4b45dd73"
+  "source_hash": "293b779b2f157db68e82f2827f2e6c5befe3ee1552eab6cfd8e7b09a9f2b1722"
 }
